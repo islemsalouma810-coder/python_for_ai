@@ -10,3 +10,4 @@ else:
     cv2.imshow("Niveaux de gris", gris)
     cv2.waitKey(0)
     cv2.destroyAllWindows()
+ 
